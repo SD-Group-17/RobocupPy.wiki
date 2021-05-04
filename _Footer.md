@@ -1,0 +1,1 @@
+The wrapper requires Ubuntu 18, because the rcssserver needs Multiverse and Universe to run. 
