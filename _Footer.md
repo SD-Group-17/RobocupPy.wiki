@@ -1,12 +1,12 @@
 Class Diagram:
-https://viewer.diagrams.net/?highlight=0000ff&edit=_blank&layers=1&nav=1#G1Odl4tn47FCRL91kM10ekrtXaLA3F57ke
+https://drive.google.com/file/d/1Odl4tn47FCRL91kM10ekrtXaLA3F57ke/view?usp=sharing
 State Diagram:
-https://viewer.diagrams.net/?highlight=0000ff&edit=_blank&layers=1&nav=1#G138TC4BMnrC_gH8BhcMD-Ofl11FFfPQQB
+https://drive.google.com/file/d/138TC4BMnrC_gH8BhcMD-Ofl11FFfPQQB/view?usp=sharing
 Deployment Diagram:
-https://viewer.diagrams.net/?highlight=0000ff&edit=_blank&layers=1&nav=1#G1q9WG0CEdEeYIgatdsM7NBNB3oR55n6cF
+https://drive.google.com/file/d/1q9WG0CEdEeYIgatdsM7NBNB3oR55n6cF/view?usp=sharing
 Process Diagram:
-https://viewer.diagrams.net/?highlight=0000ff&edit=_blank&layers=1&nav=1#G1gx2gOftHqtPP7UcInSWlElXOXJjLtqAm
+https://drive.google.com/file/d/1gx2gOftHqtPP7UcInSWlElXOXJjLtqAm/view?usp=sharing
 Component Diagram:
-https://viewer.diagrams.net/?highlight=0000ff&edit=_blank&layers=1&nav=1#G1C2nFSvjPblIGAug7nqnTuGp7SwM3K5oG
+https://drive.google.com/file/d/1C2nFSvjPblIGAug7nqnTuGp7SwM3K5oG/view?usp=sharing
 User Story:
-https://viewer.diagrams.net/?highlight=0000ff&edit=_blank&layers=1&nav=1#G1gdTNIYfB76hyVgMa73qDIz0j9-4CUTKM
+https://drive.google.com/file/d/1gdTNIYfB76hyVgMa73qDIz0j9-4CUTKM/view?usp=sharing
