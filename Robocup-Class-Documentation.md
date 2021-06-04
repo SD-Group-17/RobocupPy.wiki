@@ -1,4 +1,4 @@
-Robocup Class for Python - Contains world data, skills and wrapped functions!
+Robocup Class for Python - Contains world data, skills and wrapped functions.
 
     Class Attributes
     ----------
