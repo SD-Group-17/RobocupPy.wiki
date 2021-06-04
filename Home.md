@@ -1,1 +1,1 @@
-Welcome to the RobocupPy wiki!
+[UML Diagrams](https://github.com/SD-Group-17/RobocupPy/wiki/UML)
