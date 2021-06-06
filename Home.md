@@ -1,8 +1,10 @@
 # Sections
 
+### [Installation](https://github.com/SD-Group-17/RobocupPy/wiki/Installation)
+
 ### [Running your first game](https://github.com/SD-Group-17/RobocupPy/wiki/Running-First-Game)
 
-### [Installation](https://github.com/SD-Group-17/RobocupPy/wiki/Installation)
+### [How to send more data to python](https://github.com/SD-Group-17/RobocupPy/wiki/How-to-send-more-data-to-python)
 
 ### [Robocup Class Documentation](https://github.com/SD-Group-17/RobocupPy/wiki/Robocup-Class-Documentation)
 
