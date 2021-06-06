@@ -1,6 +1,7 @@
 # Sections
 
-[Installation](https://github.com/SD-Group-17/RobocupPy/wiki/Installation)
+
+[Running your first game](https://github.com/SD-Group-17/RobocupPy/wiki/Running-First-Game)
 
 [Robocup Class Documentation](https://github.com/SD-Group-17/RobocupPy/wiki/Robocup-Class-Documentation)
 
