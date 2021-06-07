@@ -11,3 +11,5 @@
 ### [UML Diagrams](https://github.com/SD-Group-17/RobocupPy/blob/master/Documentation/UML/ReadMe.md)
 
 ### [Requirements Document](https://github.com/SD-Group-17/RobocupPy/blob/master/Documentation/RD.pdf)
+
+### [Running Robocup out of WSL (and editing your strategy)](https://github.com/SD-Group-17/RobocupPy/wiki/Running-Robocup-out-of-WSL-(and-editing-your-stratgy))
