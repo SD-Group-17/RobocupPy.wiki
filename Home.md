@@ -9,3 +9,5 @@
 ### [Robocup Class Documentation](https://github.com/SD-Group-17/RobocupPy/wiki/Robocup-Class-Documentation)
 
 ### [UML Diagrams](https://github.com/SD-Group-17/RobocupPy/blob/master/Documentation/UML/ReadMe.md)
+
+### [Requirements Document](https://github.com/SD-Group-17/RobocupPy/blob/master/Documentation/RD.pdf)
