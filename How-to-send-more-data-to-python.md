@@ -141,6 +141,8 @@ class Robocup():
 
 As you can see, the constructor for the Robocup class in python clearly mirrors the method for worldData in C++.
 
+### Send through more data using the world data object:
+
 If you wish to pass more data through from C++ to python, simply convert that data to a PyObject (as described above) and edit the worldData() method so it accepts another object parameter, and adds it to the world_data list. 
 
 You will have to initialise the list to be larger, as well as add the object to the list:
