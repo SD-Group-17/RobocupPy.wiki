@@ -31,3 +31,15 @@ To return a specific skill, use the following format:
 ```python
 return robocup.<YOUR CHOSEN SKILL>
 ```
+
+### Debugging your code using sandbox.py
+
+Often the singularity fails to notify you if your python code is not compiling/running correctly, use sandbox.py to quickly check if your code is able to run.
+
+To use the sandbox: Navigate to the Behaviors folder in the Code_Base with your terminal, then run the following line in terminal:
+
+```
+python sandbox.py
+```
+
+This checks your selectSkill() function in strategyPy.py against a single instance of world model data to see if it is returning a skill correctly. It will also reveal any syntax errors or bugs in your code.
