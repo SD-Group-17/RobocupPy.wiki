@@ -116,7 +116,7 @@ PyObject * worldData(PyObject *  _playerNumber,PyObject * _playMode,PyObject * _
 Robocup constructor:
 ```python
 class Robocup():
-    //...
+    #...
     def __init__(self, world_data):
         """
         Parameters
@@ -140,6 +140,36 @@ class Robocup():
 ```
 
 As you can see, the constructor for the Robocup class in python clearly mirrors the method for worldData in C++.
+
+If you wish to pass more data through from C++ to python, simply convert that data to a PyObject (as described above) and edit the worldData() method so it accepts another object parameter, and adds it to the world_data list. 
+
+You will have to initialise the list to be larger, as well as add the object to the list:
+```python
+PyObject * worldData(/*...*/, PyObject yourNewObject){
+    pyList = PyList_New(n);//change the n value to match the number of parameters.
+    // ...
+    PyList_SetItem(pyList,n,yourNewObject);
+    
+    return pyList
+}
+```
+
+Now, make the relevant changes to the Robocup constructor on the python side. This will mirror the worldData() method in C++.
+
+```python
+class Robocup():
+    #...
+    def __init__(self, world_data):        
+        #...
+        self.__your_new_object = world_data[n] #we recommend making this object private, so that users do not edit (and lost) the world data they receive from the server.
+        #...
+
+    def yourObjectGetter(self):
+        return self.__your_new_object #since your object is private, you will need a getter
+```
+
+
+
 
 
 
