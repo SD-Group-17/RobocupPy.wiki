@@ -1,0 +1,24 @@
+Follow the installation instructions in the Robocup [manual](https://courses.ms.wits.ac.za/~branden/RoboCup/installsing.html) on Moodle.
+
+If you wish to edit the utaustinvilla code base stored in the utaustinvilla3d folder, cd into that folder through your ubuntu wsl. Then run:
+
+```
+code .
+```
+This line will install vscode in wsl, and open up a new vs code screen. Edit your files and don't forget to save.
+
+To run this code, navigate to the utaustinvilla3d folder through the singularity terminal, then:
+Run
+```
+cmake .
+make
+./start.sh
+```
+as per instructions in the [manual](https://courses.ms.wits.ac.za/~branden/RoboCup/installsing.html).
+
+If you have code in your windows subsytem, and you'd like to run it on your machine, you have a few options:
+
+1) Copy and paste the changes you made in windows into the relevant files in the WSL vscode IDE. Don't forget to save.
+
+
+2) Push the code base you have been editing to github. Now, pull this repository to your wsl directory. You can navigate to this folder through singularity, and run as described above. Here is a [link](https://www.freecodecamp.org/news/10-important-git-commands-that-every-developer-should-know/) to a tutorial of git commands and how to use them. You will need to use these to pull the repo into your wsl directory.
