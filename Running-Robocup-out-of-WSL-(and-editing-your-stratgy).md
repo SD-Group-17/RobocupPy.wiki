@@ -21,6 +21,8 @@ make
 ```
 as per instructions in the [manual](https://courses.ms.wits.ac.za/~branden/RoboCup/installsing.html).
 
+## Importing code from your C drive to the WSL directory, so you can run it in the server:
+
 If you have code in your windows subsytem, and you'd like to run it on your machine, you have a few options:
 
 1) Copy and paste the changes you made in windows into the relevant files of the utaustinvilla3d folder - paste using vscode IDE you opened in wsl. Don't forget to save.
