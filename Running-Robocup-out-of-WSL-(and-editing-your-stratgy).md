@@ -1,3 +1,7 @@
+First, some context: The wsl directory on your machine is treated as a separate location to your C drive. The singularity is run out of the wsl directory. This means that if you have coded a robocup team, with the code saved somewhere on your C drive, you won't be able to run it on the server.
+This tutorial is an explanation on how to edit and run team code through the wsl.
+
+
 Follow the installation instructions in the Robocup [manual](https://courses.ms.wits.ac.za/~branden/RoboCup/installsing.html) on Moodle.
 
 If you wish to edit the utaustinvilla code base stored in the utaustinvilla3d folder, cd into that folder through your ubuntu wsl. Then run:
@@ -8,6 +12,7 @@ code .
 This line will install vscode in wsl, and open up a new vs code screen. Edit your files and don't forget to save.
 
 To run this code, navigate to the utaustinvilla3d folder through the singularity terminal, then:
+
 Run
 ```
 cmake .
