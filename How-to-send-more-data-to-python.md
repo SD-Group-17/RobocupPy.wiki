@@ -78,7 +78,7 @@ In strategy.cc, there is a method: worldData(), which takes in a series of PyObj
 C++ side:
 ```C++
 PyObject * world_data = worldData(playerNumPy,playModePy,sidePy,posPy,ballPy, teamPositionsPy, oppPositionsPy ,teamDistToBallPy,OppDistToBallPy);
-n = pyFunction(world_data,pos);
+n = pyFunction(world_data,pos); //This calls on selectSkill() in python, passing it world_data as a parameter
 ```
 Python side:
 ```python
