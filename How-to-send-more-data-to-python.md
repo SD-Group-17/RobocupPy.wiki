@@ -75,9 +75,16 @@ PyList_SetItem(PyList,0,item);
 In strategy.cc, there is a method: worldData(), which takes in a series of PyObjects, and returns them as a list. It is this list, world_data, that is passed through to python.
 
 ### Passing the world_data list through to python:
+C++ side:
 ```C++
 PyObject * world_data = worldData(playerNumPy,playModePy,sidePy,posPy,ballPy, teamPositionsPy, oppPositionsPy ,teamDistToBallPy,OppDistToBallPy);
 n = pyFunction(world_data,pos);
+```
+Python side:
+```python
+import Robocup as RC
+def selectSkill(world_data): #see how selectSkill() takes in world_data as a parameter
+    robocup = RC.Robocup(world_data) #see how the Robocup constructor takes in world_data as a parameter
 ```
 
 ### Comparing the worldData() method to the constructor for the Robocup class in python:
