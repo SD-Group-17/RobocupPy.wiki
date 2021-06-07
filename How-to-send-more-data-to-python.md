@@ -147,10 +147,10 @@ If you wish to pass more data through from C++ to python, simply convert that da
 
 You will have to initialise the list to be larger, as well as add the object to the list:
 ```python
-PyObject * worldData(/*...*/, PyObject yourNewObject){
+PyObject * worldData(/*...*/, PyObject yourNewObject){ //adding your new object to the parameters for worldData()
     pyList = PyList_New(n);//change the n value to match the number of parameters.
     // ...
-    PyList_SetItem(pyList,n,yourNewObject);
+    PyList_SetItem(pyList,n,yourNewObject); //adding your new object to the world_data list at index n
     
     return pyList
 }
