@@ -122,7 +122,7 @@ class Robocup():
         Parameters
         ----------
         world data passed through to selectSkill() - ALTERATION IS NOT RECOMMENDED
-        This mirrors worldDate object on C++ side
+        This mirrors worldData method on C++ side
         """
 
         #World Model Data:
